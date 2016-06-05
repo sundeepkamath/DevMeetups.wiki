@@ -7,5 +7,5 @@
 |||Search|||
 |||View meetup details|||
 
-**bold** => core use cases that shape the domain model
+**bold** => core use cases that shape the domain model  
 *italics* => supporting use cases
