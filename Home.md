@@ -7,6 +7,7 @@ The requirements, corresponding use cases and the priority of these use case hav
 1. [Requirements](https://github.com/sundeepkamath/DevMeetups/wiki/Requirements)  
 2. [Use cases based on requirements](https://github.com/sundeepkamath/DevMeetups/wiki/Use-cases-based-on-the-requirements)  
 3. [Ordered use cases](https://github.com/sundeepkamath/DevMeetups/wiki/3-Use-cases-prioritized-in-order-based-on-dependencies)  
-4. 
+4. [Prioritized use cases](https://github.com/sundeepkamath/DevMeetups/wiki/4-Identifying-the-core-use-cases-with-a-few-supporting-ones-for-E2E-flow)  
+
 
 
